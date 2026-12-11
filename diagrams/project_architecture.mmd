@@ -1,0 +1,40 @@
+%%{init: {"theme": "base", "flowchart": {"curve": "linear", "nodeSpacing": 32, "rankSpacing": 42}, "themeVariables": {"fontFamily": "Arial, sans-serif", "fontSize": "14px", "primaryColor": "#f4f7fb", "primaryBorderColor": "#52677f", "primaryTextColor": "#17212b", "lineColor": "#52677f"}}}%%
+flowchart LR
+    subgraph INPUT["Input"]
+        CSV["balanced_dataset.csv"]
+    end
+
+    subgraph PREP["Preparation"]
+        QC["Quality checks<br/>and cleaning"]
+        FE["14 numeric features<br/>+ training-only TLD frequency"]
+    end
+
+    subgraph EXP["Experiments"]
+        SPLIT["Stratified and<br/>domain-grouped splits"]
+        LR["Logistic Regression"]
+        RF["Random Forest"]
+        XGB["XGBoost"]
+        MLP["Multilayer perceptron"]
+    end
+
+    subgraph OUTPUT["Analysis and artifacts"]
+        EVAL["Holdout metrics<br/>and cross-validation"]
+        CHECKS["Feature importance<br/>and ablation checks"]
+        ART["JSON · CSV · PNG<br/>IEEE report"]
+    end
+
+    CSV --> QC --> FE --> SPLIT
+    SPLIT --> LR
+    SPLIT --> RF
+    SPLIT --> XGB
+    SPLIT --> MLP
+    LR --> EVAL
+    RF --> EVAL
+    XGB --> EVAL
+    MLP --> EVAL
+    EVAL --> CHECKS --> ART
+
+    style INPUT fill:#ffffff,stroke:#8b99a8,stroke-width:1px
+    style PREP fill:#f7f9fc,stroke:#8b99a8,stroke-width:1px
+    style EXP fill:#ffffff,stroke:#8b99a8,stroke-width:1px
+    style OUTPUT fill:#f7f9fc,stroke:#8b99a8,stroke-width:1px

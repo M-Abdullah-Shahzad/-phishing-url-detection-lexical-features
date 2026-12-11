@@ -1,0 +1,46 @@
+%%{init: {"theme": "base", "flowchart": {"curve": "basis", "nodeSpacing": 28, "rankSpacing": 34, "htmlLabels": true, "wrappingWidth": 460}, "themeVariables": {"fontFamily": "Times New Roman", "fontSize": "15px", "primaryColor": "#eef5fe", "primaryBorderColor": "#257de0", "primaryTextColor": "#191919", "lineColor": "#555555"}}}%%
+flowchart TD
+    A["<b>1. Dataset acquisition</b><br/>Phishing URL Detection Dataset (Kaggle, CC0)<br/>balanced_dataset.csv · 242,056 URLs · 18 columns<br/>121,028 phishing / 121,028 legitimate"]
+    B["<b>2. Loading and quality checks</b><br/>Shape, data types, class counts, duplicates<br/>Missing: 236 tld (all phishing), 4 domain"]
+    C["<b>3. Cleaning and feature preparation</b><br/>Drop 4 rows without domain · tld missing → 'unknown'<br/>Remove url and domain text · frequency-encode tld (train only)<br/>15 lexical features"]
+    A --> B --> C
+
+    C --> D1["<b>4a. Stratified random split</b><br/>80% train (193,641) / 20% test (48,411)"]
+    C --> D2["<b>4b. Domain-grouped split</b><br/>StratifiedGroupKFold by website<br/>no website in both train and test"]
+
+    D1 --> E["<b>5. Scaling and hyperparameter tuning</b> (training data only)<br/>StandardScaler for LR and DNN · GridSearchCV (3-fold, F1)"]
+    D2 --> E
+
+    E --> M1["<b>Logistic<br/>Regression</b>"]
+    E --> M2["<b>Random<br/>Forest</b>"]
+    E --> M3["<b>XGBoost</b>"]
+    E --> M4["<b>Deep Neural<br/>Network (MLP)</b>"]
+
+    M1 --> F["<b>7. Evaluation</b><br/>Stratified 5-fold CV on training set · final scores on untouched test set<br/>Accuracy · Precision · Recall · F1-score · ROC-AUC · Confusion matrix"]
+    M2 --> F
+    M3 --> F
+    M4 --> F
+
+    F --> G1["<b>8. Feature analysis</b> (RQ1)<br/>RF impurity · XGBoost gain<br/>permutation importance"]
+    F --> G2["<b>9. Robustness</b> (RQ4, RQ5)<br/>ablation without tld / https_flag<br/>domain-grouped results"]
+    G1 --> H["<b>10. Decision</b><br/>select final model"]
+    G2 --> H
+
+    subgraph S6 ["6. Model training"]
+        M1
+        M2
+        M3
+        M4
+    end
+
+    classDef lr fill:#ffffff,stroke:#257de0,stroke-width:2px
+    classDef rf fill:#ffffff,stroke:#f47230,stroke-width:2px
+    classDef xgb fill:#ffffff,stroke:#00b894,stroke-width:2px
+    classDef dnn fill:#ffffff,stroke:#f2a600,stroke-width:2px
+    classDef decide fill:#257de0,stroke:#1757ac,color:#ffffff
+    class M1 lr
+    class M2 rf
+    class M3 xgb
+    class M4 dnn
+    class H decide
+    style S6 fill:#fafafa,stroke:#bbbbbb,stroke-dasharray: 4 3

@@ -1,0 +1,46 @@
+[    1.2s] loaded {'rows': 242056, 'cols': 18, 'label_counts': {'1': 121028, '0': 121028}, 'missing': {'domain': 4, 'tld': 236}, 'duplicate_urls': 0, 'duplicate_rows': 0, 'tld_missing_by_label': {'1': 236}, 'domain_missing_by_label': {'1': 4}, 'distinct_tld': 1543, 'distinct_domain': 131141}
+[    1.8s] cleaned {'rows': 242052, 'label_counts': {'0': 121028, '1': 121024}, 'sites': 126684}
+[    2.2s] split {'train': 193641, 'test': 48411, 'features': ['url_length', 'url_entropy', 'slash_count', 'query_length', 'domain_length', 'domain_entropy', 'sub_domain', 'digit_count', 'special_char_count', 'hyphen_count', 'https_flag', 'ip_flag', 'at_flag', 'keyword_flag', 'tld_freq']}
+[    8.5s] tuned Logistic Regression {'C': 0.1} 0.8805
+[  142.9s] tuned Random Forest {'max_depth': 20, 'max_features': 'sqrt', 'min_samples_leaf': 1} 0.9515
+[  656.1s] tuned XGBoost {'learning_rate': 0.1, 'max_depth': 6, 'subsample': 0.8} 0.9573
+[  691.0s] dnn arch (64, 32) 0.9373
+[  756.3s] dnn arch (128, 64, 32) 0.943
+[  763.7s] cv Logistic Regression {'accuracy': 0.8807, 'precision': 0.8991, 'recall': 0.8576, 'f1': 0.8779, 'roc_auc': 0.9446}
+[ 1007.8s] cv Random Forest {'accuracy': 0.9562, 'precision': 0.9644, 'recall': 0.9474, 'f1': 0.9558, 'roc_auc': 0.9916}
+[ 1087.5s] cv XGBoost {'accuracy': 0.9615, 'precision': 0.9688, 'recall': 0.9538, 'f1': 0.9612, 'roc_auc': 0.9932}
+[ 1506.3s] cv DNN {'accuracy': 0.9479, 'precision': 0.9538, 'recall': 0.9413, 'f1': 0.9475, 'roc_auc': 0.988}
+[ 1508.3s] test Logistic Regression {'accuracy': 0.8811, 'precision': 0.8999, 'recall': 0.8576, 'f1': 0.8782, 'roc_auc': 0.9451, 'fpr': np.float64(0.0953), 'fnr': np.float64(0.1424), 'train_seconds': 1.6594, 'predict_ms_per_1k': 1.3875}
+[ 1826.5s] test Random Forest {'accuracy': 0.9568, 'precision': 0.9651, 'recall': 0.9478, 'f1': 0.9564, 'roc_auc': 0.9915, 'fpr': np.float64(0.0342), 'fnr': np.float64(0.0522), 'train_seconds': 305.1323, 'predict_ms_per_1k': 255.7727}
+[ 1870.5s] test XGBoost {'accuracy': 0.9605, 'precision': 0.9675, 'recall': 0.9531, 'f1': 0.9602, 'roc_auc': 0.9931, 'fpr': np.float64(0.0321), 'fnr': np.float64(0.0469), 'train_seconds': 43.0764, 'predict_ms_per_1k': 13.3632}
+[ 2059.0s] test DNN {'accuracy': 0.9486, 'precision': 0.9607, 'recall': 0.9354, 'f1': 0.9479, 'roc_auc': 0.9888, 'fpr': np.float64(0.0383), 'fnr': np.float64(0.0646), 'train_seconds': 188.127, 'predict_ms_per_1k': 4.4338}
+[ 2069.0s] importance
+            feature  rf_impurity  xgb_gain  perm_acc_drop  perm_std
+        https_flag       0.3292    0.6091         0.1719    0.0029
+        sub_domain       0.1927    0.0998         0.1285    0.0019
+       digit_count       0.0586    0.0456         0.0511    0.0017
+    domain_entropy       0.0614    0.0184         0.0460    0.0011
+          tld_freq       0.0739    0.0172         0.0384    0.0009
+        url_length       0.0599    0.0251         0.0371    0.0005
+     domain_length       0.0411    0.0111         0.0353    0.0012
+       url_entropy       0.0675    0.0162         0.0289    0.0009
+       slash_count       0.0281    0.0209         0.0170    0.0009
+      keyword_flag       0.0260    0.0638         0.0077    0.0006
+special_char_count       0.0269    0.0138         0.0058    0.0006
+      hyphen_count       0.0183    0.0097         0.0047    0.0004
+      query_length       0.0099    0.0077         0.0030    0.0002
+           at_flag       0.0011    0.0191         0.0022    0.0001
+           ip_flag       0.0055    0.0225         0.0002    0.0001
+[ 2070.2s] ablation no_tld Logistic Regression 0.877 0.8739
+[ 2150.2s] ablation no_tld Random Forest 0.9491 0.9486
+[ 2167.3s] ablation no_tld XGBoost 0.9498 0.9493
+[ 8710.7s] ablation no_tld DNN 0.9431 0.9422
+[ 8712.3s] ablation no_https Logistic Regression 0.841 0.8379
+[ 8873.2s] ablation no_https Random Forest 0.9302 0.9284
+[ 8893.7s] ablation no_https XGBoost 0.9348 0.9336
+[ 9142.0s] ablation no_https DNN 0.9123 0.9107
+[ 9292.6s] grouped Logistic Regression 0.8805 0.8774
+[ 9365.8s] grouped Random Forest 0.9546 0.9542
+[ 9411.4s] grouped XGBoost 0.9612 0.961
+[ 9537.5s] grouped DNN 0.947 0.9465
+[ 9546.5s] done

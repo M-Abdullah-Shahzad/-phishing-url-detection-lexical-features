@@ -1,0 +1,22 @@
+{
+ "Logistic Regression": {
+  "train_seconds": 0.8839418888092041,
+  "predict_ms_per_1k": 0.41315840280077426,
+  "accuracy_check": 0.8811014025737952
+ },
+ "Random Forest": {
+  "train_seconds": 119.32059168815613,
+  "predict_ms_per_1k": 35.076021584233054,
+  "accuracy_check": 0.956786680713061
+ },
+ "XGBoost": {
+  "train_seconds": 18.388012647628784,
+  "predict_ms_per_1k": 6.016051647858191,
+  "accuracy_check": 0.960525500402801
+ },
+ "DNN": {
+  "train_seconds": 212.43642163276672,
+  "predict_ms_per_1k": 3.353752709408216,
+  "accuracy_check": 0.9485654086881081
+ }
+}

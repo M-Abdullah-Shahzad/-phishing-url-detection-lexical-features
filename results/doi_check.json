@@ -1,0 +1,649 @@
+[
+ {
+  "doi": "10.1038/s41598-026-51981-2",
+  "handle_code": 1,
+  "resolves_to": "https://www.nature.com/articles/s41598-026-51981-2",
+  "crossref_status": 200,
+  "title": "A metaheuristic feature selection model using bat optimization for malicious URL attack detection",
+  "authors": [
+   "Omar Almomani",
+   "Mahran Al-Zyoud",
+   "Yazeed Alsarhan",
+   "Ammar Almomani",
+   "Thair Khdour",
+   "Khaled Mohammad Alomari",
+   "Said A. Salloum"
+  ],
+  "journal": "Scientific Reports",
+  "volume": "16",
+  "issue": "1",
+  "page": null,
+  "article_number": "20944",
+  "published-online": [
+   2026,
+   5,
+   6
+  ],
+  "issued": [
+   2026,
+   5,
+   6
+  ]
+ },
+ {
+  "doi": "10.1038/s41598-026-63981-3",
+  "handle_code": 1,
+  "resolves_to": "https://www.nature.com/articles/s41598-026-63981-3",
+  "crossref_status": 200,
+  "title": "Phishing webpage detection using structured URL generation",
+  "authors": [
+   "Sultan Asiri",
+   "Naif Alasmari"
+  ],
+  "journal": "Scientific Reports",
+  "volume": "16",
+  "issue": "1",
+  "page": null,
+  "article_number": "31327",
+  "published-online": [
+   2026,
+   7,
+   27
+  ],
+  "issued": [
+   2026,
+   7,
+   27
+  ]
+ },
+ {
+  "doi": "10.1038/s41598-026-60046-3",
+  "handle_code": 1,
+  "resolves_to": "https://www.nature.com/articles/s41598-026-60046-3",
+  "crossref_status": 200,
+  "title": "Adversarial-resilient lightweight phishing url detection: Evaluating lexical &amp; metadata features under evasion techniques",
+  "authors": [
+   "Ayan Chaudhuri",
+   "Mohankumar B"
+  ],
+  "journal": "Scientific Reports",
+  "volume": "16",
+  "issue": "1",
+  "page": null,
+  "article_number": "26668",
+  "published-online": [
+   2026,
+   7,
+   6
+  ],
+  "issued": [
+   2026,
+   7,
+   6
+  ]
+ },
+ {
+  "doi": "10.1038/s41598-025-34790-x",
+  "handle_code": 1,
+  "resolves_to": "https://www.nature.com/articles/s41598-025-34790-x",
+  "crossref_status": 200,
+  "title": "Metadata driven malicious URL detection using RoBERTa large and multi source network threat intelligence",
+  "authors": [
+   "Lina Chen",
+   "Liang Meng"
+  ],
+  "journal": "Scientific Reports",
+  "volume": "16",
+  "issue": "1",
+  "page": null,
+  "article_number": "5449",
+  "published-online": [
+   2026,
+   1,
+   29
+  ],
+  "issued": [
+   2026,
+   1,
+   29
+  ]
+ },
+ {
+  "doi": "10.1109/ACCESS.2026.3687862",
+  "handle_code": 1,
+  "resolves_to": "https://ieeexplore.ieee.org/document/11495043/",
+  "crossref_status": 200,
+  "title": "Adaptive Cloud–Edge Coordination for Real-Time Phishing URL Detection With Distributed Caching and ONNX-Based Inference",
+  "authors": [
+   "Minh Linh Dam",
+   "Duy Hung Ha",
+   "Trong Thua Huynh",
+   "Cong Hung Tran",
+   "Miroslav Voznak"
+  ],
+  "journal": "IEEE Access",
+  "volume": "14",
+  "issue": null,
+  "page": "67492-67517",
+  "article_number": null,
+  "published-print": [
+   2026
+  ],
+  "issued": [
+   2026
+  ]
+ },
+ {
+  "doi": "10.1038/s41598-024-74725-6",
+  "handle_code": 1,
+  "resolves_to": "https://www.nature.com/articles/s41598-024-74725-6",
+  "crossref_status": 200,
+  "title": "Phishing URL detection with neural networks: an empirical study",
+  "authors": [
+   "Hayk Ghalechyan",
+   "Elina Israyelyan",
+   "Avag Arakelyan",
+   "Gerasim Hovhannisyan",
+   "Arman Davtyan"
+  ],
+  "journal": "Scientific Reports",
+  "volume": "14",
+  "issue": "1",
+  "page": null,
+  "article_number": "25134",
+  "published-online": [
+   2024,
+   10,
+   24
+  ],
+  "issued": [
+   2024,
+   10,
+   24
+  ]
+ },
+ {
+  "doi": "10.1038/s41598-026-46481-2",
+  "handle_code": 1,
+  "resolves_to": "https://www.nature.com/articles/s41598-026-46481-2",
+  "crossref_status": 200,
+  "title": "Deep learning-based phishing classification framework for accurate detection using optimized URL intelligence",
+  "authors": [
+   "R. Gobinath",
+   "S. Manikandan"
+  ],
+  "journal": "Scientific Reports",
+  "volume": "16",
+  "issue": "1",
+  "page": null,
+  "article_number": "15794",
+  "published-online": [
+   2026,
+   4,
+   2
+  ],
+  "issued": [
+   2026,
+   4,
+   2
+  ]
+ },
+ {
+  "doi": "10.1109/ACCESS.2025.3626819",
+  "handle_code": 1,
+  "resolves_to": "https://ieeexplore.ieee.org/document/11221209/",
+  "crossref_status": 200,
+  "title": "Enhanced Phishing Detection Approach Using a Layered Model: Domain Squatting and URL Obfuscation Identification and Lexical Feature-Based Classification",
+  "authors": [
+   "Richa Goenka",
+   "Meenu Chawla",
+   "Namita Tiwari"
+  ],
+  "journal": "IEEE Access",
+  "volume": "13",
+  "issue": null,
+  "page": "187285-187306",
+  "article_number": null,
+  "published-print": [
+   2025
+  ],
+  "issued": [
+   2025
+  ]
+ },
+ {
+  "doi": "10.1038/s41598-025-31447-7",
+  "handle_code": 1,
+  "resolves_to": "https://www.nature.com/articles/s41598-025-31447-7",
+  "crossref_status": 200,
+  "title": "PhishNet 1.0: optuna-optimized stacking ensemble with Boruta-based feature selection for phishing URL detection",
+  "authors": [
+   "Achin Jain",
+   "Shakir Khan",
+   "Kashish Koli",
+   "Harsh Taneja",
+   "Arvind Panwar",
+   "Thamer Alshammari",
+   "Essam Mohamed Obaid",
+   "Seid Mehammed Abdu"
+  ],
+  "journal": "Scientific Reports",
+  "volume": "16",
+  "issue": "1",
+  "page": null,
+  "article_number": "1480",
+  "published-online": [
+   2025,
+   12,
+   6
+  ],
+  "issued": [
+   2025,
+   12,
+   6
+  ]
+ },
+ {
+  "doi": "10.1109/ACCESS.2025.3601387",
+  "handle_code": 1,
+  "resolves_to": "https://ieeexplore.ieee.org/document/11132339/",
+  "crossref_status": 200,
+  "title": "“Think Before You Click”—Malicious URL Detection in Cybersecurity: A Systematic Review and Research Roadmap",
+  "authors": [
+   "Saurabh Kailas",
+   "R. Roopalakshmi"
+  ],
+  "journal": "IEEE Access",
+  "volume": "13",
+  "issue": null,
+  "page": "154305-154325",
+  "article_number": null,
+  "published-print": [
+   2025
+  ],
+  "issued": [
+   2025
+  ]
+ },
+ {
+  "doi": "10.1038/s41598-025-27984-w",
+  "handle_code": 1,
+  "resolves_to": "https://www.nature.com/articles/s41598-025-27984-w",
+  "crossref_status": 200,
+  "title": "Explainable phishing website detection for secure and sustainable cyber infrastructure",
+  "authors": [
+   "Tanzila Kehkashan",
+   "Maha Abdelhaq",
+   "Ahmad Sami Al-Shamayleh",
+   "Nazish Huda",
+   "Imran Ashraf Yaseen",
+   "Abdelmuttlib Ibrahim Abdalla Ahmed",
+   "Adnan Akhunzada"
+  ],
+  "journal": "Scientific Reports",
+  "volume": "15",
+  "issue": "1",
+  "page": null,
+  "article_number": "41751",
+  "published-online": [
+   2025,
+   11,
+   25
+  ],
+  "issued": [
+   2025,
+   11,
+   25
+  ]
+ },
+ {
+  "doi": "10.1038/s41598-025-26653-2",
+  "handle_code": 1,
+  "resolves_to": "https://www.nature.com/articles/s41598-025-26653-2",
+  "crossref_status": 200,
+  "title": "Lightweight malicious URL detection using deep learning and large language models",
+  "authors": [
+   "Hareem Kibriya",
+   "Rashid Amin",
+   "Sultan S. Alshamrani",
+   "Safia Rehman",
+   "Mehdi Hassan",
+   "Faisal S. Alsubaei"
+  ],
+  "journal": "Scientific Reports",
+  "volume": "15",
+  "issue": "1",
+  "page": null,
+  "article_number": "43044",
+  "published-online": [
+   2025,
+   12,
+   2
+  ],
+  "issued": [
+   2025,
+   12,
+   2
+  ]
+ },
+ {
+  "doi": "10.1109/ACCESS.2025.3630334",
+  "handle_code": 1,
+  "resolves_to": "https://ieeexplore.ieee.org/document/11231397/",
+  "crossref_status": 200,
+  "title": "Feature Engineering for Phishing Website Detection Using Machine Learning: A Systematic Review",
+  "authors": [
+   "Yanche Ari Kustiawan",
+   "Khairil Imran Ghauth"
+  ],
+  "journal": "IEEE Access",
+  "volume": "13",
+  "issue": null,
+  "page": "192080-192104",
+  "article_number": null,
+  "published-print": [
+   2025
+  ],
+  "issued": [
+   2025
+  ]
+ },
+ {
+  "doi": "10.1109/ACCESS.2025.3614126",
+  "handle_code": 1,
+  "resolves_to": "https://ieeexplore.ieee.org/document/11177149/",
+  "crossref_status": 200,
+  "title": "PhishOFE: A Novel Machine Learning Framework for Real-Time Phishing URL Detection With Optimized Feature Engineering",
+  "authors": [
+   "Yanche Ari Kustiawan",
+   "Khairil Imran Ghauth"
+  ],
+  "journal": "IEEE Access",
+  "volume": "13",
+  "issue": null,
+  "page": "169606-169627",
+  "article_number": null,
+  "published-print": [
+   2025
+  ],
+  "issued": [
+   2025
+  ]
+ },
+ {
+  "doi": "10.1109/ACCESS.2025.3605302",
+  "handle_code": 1,
+  "resolves_to": "https://ieeexplore.ieee.org/document/11488989/",
+  "crossref_status": 200,
+  "title": "Hybrid Ensemble Learning for Malicious URL Detection With BERT and Boosting Models",
+  "authors": [
+   "Junhyeong Lee",
+   "Hyun Kwon"
+  ],
+  "journal": "IEEE Access",
+  "volume": "14",
+  "issue": null,
+  "page": "62045-62058",
+  "article_number": null,
+  "published-print": [
+   2026
+  ],
+  "issued": [
+   2026
+  ]
+ },
+ {
+  "doi": "10.1109/ACCESS.2024.3516754",
+  "handle_code": 1,
+  "resolves_to": "https://ieeexplore.ieee.org/document/10798104/",
+  "crossref_status": 200,
+  "title": "Machine Learning-Enabled Attacks on Anti-Phishing Blacklists",
+  "authors": [
+   "Wenhao Li",
+   "Shams Ul Arfeen Laghari",
+   "Selvakumar Manickam",
+   "Yung-Wey Chong",
+   "Binyong Li"
+  ],
+  "journal": "IEEE Access",
+  "volume": "12",
+  "issue": null,
+  "page": "191586-191602",
+  "article_number": null,
+  "published-print": [
+   2024
+  ],
+  "issued": [
+   2024
+  ]
+ },
+ {
+  "doi": "10.1109/ACCESS.2026.3672690",
+  "handle_code": 1,
+  "resolves_to": "https://ieeexplore.ieee.org/document/11428202/",
+  "crossref_status": 200,
+  "title": "XGBoost-Based URL Phishing Detection Method With Cross-Dataset Validation",
+  "authors": [
+   "Milosz Misiek",
+   "Tomasz Hyla"
+  ],
+  "journal": "IEEE Access",
+  "volume": "14",
+  "issue": null,
+  "page": "43200-43212",
+  "article_number": null,
+  "published-print": [
+   2026
+  ],
+  "issued": [
+   2026
+  ]
+ },
+ {
+  "doi": "10.1109/ACCESS.2025.3610961",
+  "handle_code": 1,
+  "resolves_to": "https://ieeexplore.ieee.org/document/11168175/",
+  "crossref_status": 200,
+  "title": "Website Phishing Attack Detection Using Innovative Meta Learning-Based Ensemble Approach",
+  "authors": [
+   "Saba Naseeb",
+   "Shabana Ramzan",
+   "Ali Raza",
+   "Muhammad Shadab Alam Hashmi",
+   "Yeonghyeon Gu",
+   "Muhammad Syafrudin",
+   "Norma Latif Fitriyani"
+  ],
+  "journal": "IEEE Access",
+  "volume": "13",
+  "issue": null,
+  "page": "164249-164264",
+  "article_number": null,
+  "published-print": [
+   2025
+  ],
+  "issued": [
+   2025
+  ]
+ },
+ {
+  "doi": "10.1109/ACCESS.2024.3412331",
+  "handle_code": 1,
+  "resolves_to": "https://ieeexplore.ieee.org/document/10552700/",
+  "crossref_status": 200,
+  "title": "Enhancing Malicious URL Detection: A Novel Framework Leveraging Priority Coefficient and Feature Evaluation",
+  "authors": [
+   "Ahmad Sahban Rafsanjani",
+   "Norshaliza Binti Kamaruddin",
+   "Mehran Behjati",
+   "Saad Aslam",
+   "Aaliya Sarfaraz",
+   "Angela Amphawan"
+  ],
+  "journal": "IEEE Access",
+  "volume": "12",
+  "issue": null,
+  "page": "85001-85026",
+  "article_number": null,
+  "published-print": [
+   2024
+  ],
+  "issued": [
+   2024
+  ]
+ },
+ {
+  "doi": "10.1109/ACCESS.2024.3409049",
+  "handle_code": 1,
+  "resolves_to": "https://ieeexplore.ieee.org/document/10546980/",
+  "crossref_status": 200,
+  "title": "An Effective Detection Approach for Phishing URL Using ResMLP",
+  "authors": [
+   "S. Remya",
+   "Manu J. Pillai",
+   "Kajal K. Nair",
+   "Somula Rama Subbareddy",
+   "Yong Yun Cho"
+  ],
+  "journal": "IEEE Access",
+  "volume": "12",
+  "issue": null,
+  "page": "79367-79382",
+  "article_number": null,
+  "published-print": [
+   2024
+  ],
+  "issued": [
+   2024
+  ]
+ },
+ {
+  "doi": "10.1109/ACCESS.2025.3561237",
+  "handle_code": 1,
+  "resolves_to": "https://ieeexplore.ieee.org/document/10965675/",
+  "crossref_status": 200,
+  "title": "RSTHFS: A Rough Set Theory-Based Hybrid Feature Selection Method for Phishing Website Classification",
+  "authors": [
+   "Jahanggir Hossain Setu",
+   "Nabarun Halder",
+   "Ashraful Islam",
+   "M. Ashraful Amin"
+  ],
+  "journal": "IEEE Access",
+  "volume": "13",
+  "issue": null,
+  "page": "68820-68830",
+  "article_number": null,
+  "published-print": [
+   2025
+  ],
+  "issued": [
+   2025
+  ]
+ },
+ {
+  "doi": "10.1109/ACCESS.2024.3387437",
+  "handle_code": 1,
+  "resolves_to": "https://ieeexplore.ieee.org/document/10497090/",
+  "crossref_status": 200,
+  "title": "A Framework for Preparing a Balanced and Comprehensive Phishing Dataset",
+  "authors": [
+   "Ivan Skula",
+   "Michal Kvet"
+  ],
+  "journal": "IEEE Access",
+  "volume": "12",
+  "issue": null,
+  "page": "53610-53622",
+  "article_number": null,
+  "published-print": [
+   2024
+  ],
+  "issued": [
+   2024
+  ]
+ },
+ {
+  "doi": "10.1109/ACCESS.2025.3591843",
+  "handle_code": 1,
+  "resolves_to": "https://ieeexplore.ieee.org/document/11091290/",
+  "crossref_status": 200,
+  "title": "Enhancing Generalization in Phishing URL Detection via a Fine-Tuned BERT-Based Multimodal Approach",
+  "authors": [
+   "Yi Wei",
+   "Masaya Nakayama",
+   "Yuji Sekiya"
+  ],
+  "journal": "IEEE Access",
+  "volume": "13",
+  "issue": null,
+  "page": "131197-131216",
+  "article_number": null,
+  "published-print": [
+   2025
+  ],
+  "issued": [
+   2025
+  ]
+ },
+ {
+  "doi": "10.1109/ACCESS.2025.3629370",
+  "handle_code": 1,
+  "resolves_to": "https://ieeexplore.ieee.org/document/11226994/",
+  "crossref_status": 200,
+  "title": "Fed-urlBERT: Client-Split Federated BERT for Malicious URL Detection",
+  "authors": [
+   "Qiao Zan",
+   "Liangliang Song",
+   "Haokun He",
+   "Qi Wang",
+   "Yawen Deng",
+   "Yanbin Wang",
+   "Yiwei Liu",
+   "Yujie Li"
+  ],
+  "journal": "IEEE Access",
+  "volume": "13",
+  "issue": null,
+  "page": "191164-191179",
+  "article_number": null,
+  "published-print": [
+   2025
+  ],
+  "issued": [
+   2025
+  ]
+ },
+ {
+  "doi": "10.1038/s41598-025-91148-z",
+  "handle_code": 1,
+  "resolves_to": "https://www.nature.com/articles/s41598-025-91148-z",
+  "crossref_status": 200,
+  "title": "An integrated CSPPC and BiLSTM framework for malicious URL detection",
+  "authors": [
+   "Jinyang Zhou",
+   "Kun Zhang",
+   "Anas Bilal",
+   "Yu Zhou",
+   "Yukang Fan",
+   "Wenting Pan",
+   "Xin Xie",
+   "Qi Peng"
+  ],
+  "journal": "Scientific Reports",
+  "volume": "15",
+  "issue": "1",
+  "page": null,
+  "article_number": "6659",
+  "published-online": [
+   2025,
+   2,
+   24
+  ],
+  "issued": [
+   2025,
+   2,
+   24
+  ]
+ }
+]
